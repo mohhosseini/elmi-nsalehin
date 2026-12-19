@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T06:52:44.074Z",
+  "exams": [
+    {
+      "id": "exam_1797663146941",
+      "name": "پایان دوره پاییز",
+      "date": "1405/3/10",
+      "mathTotal": 8,
+      "scienceTotal": 3,
+      "averages": {
+        "mathWithPenalty": 4.17,
+        "scienceWithPenalty": 22.22,
+        "overallWithPenalty": 13.19
+      },
+      "students": [
+        {
+          "id": "09090",
+          "name": "علی",
+          "math": {
+            "correct": 2,
+            "wrong": 5,
+            "blank": 1,
+            "withPenalty": 4.17,
+            "withoutPenalty": 25,
+            "rank": 1
+          },
+          "science": {
+            "correct": 1,
+            "wrong": 1,
+            "blank": 1,
+            "withPenalty": 22.22,
+            "withoutPenalty": 33.33,
+            "rank": 1
+          },
+          "overallWithPenalty": 13.19,
+          "overallRank": 1
+        }
+      ]
+    }
+  ]
+}
