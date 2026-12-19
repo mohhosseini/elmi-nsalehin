@@ -1,0 +1,19 @@
+{
+  "name": "سامانه مشاهده کارنامه طرح علمی صالحین بهشتی",
+  "short_name": "صالحین بهشتی",
+  "description": "سامانه مشاهده کارنامه طرح علمی صالحین بهشتی",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4fa",
+  "theme_color": "#744696",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
