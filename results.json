@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T11:22:32.335Z",
+  "exams": [
+    {
+      "id": "exam_1797679344439",
+      "name": "آزمون پایان دوره پاییز",
+      "date": "1405/09/27",
+      "mathTotal": 16,
+      "scienceTotal": 20,
+      "averages": {
+        "mathWithPenalty": 18.85,
+        "scienceWithPenalty": 26.33,
+        "overallWithPenalty": 22.59
+      },
+      "students": [
+        {
+          "id": "17384926",
+          "name": "مرصاد محمدحسینی",
+          "math": {
+            "correct": 4,
+            "wrong": 5,
+            "blank": 7,
+            "withPenalty": 14.58,
+            "withoutPenalty": 25,
+            "rank": 11
+          },
+          "science": {
+            "correct": 1,
+            "wrong": 6,
+            "blank": 13,
+            "withPenalty": 0,
+            "withoutPenalty": 5,
+            "rank": 20
+          },
+          "overallWithPenalty": 7.29,
+          "overallRank": 20
+        },
+        {
+          "id": "18472635",
+          "name": "مینایی",
+          "math": {
+            "correct": 2,
+            "wrong": 1,
+            "blank": 13,
+            "withPenalty": 10.42,
+            "withoutPenalty": 12.5,
+            "rank": 14
+          },
+          "science": {
+            "correct": 10,
+            "wrong": 3,
+            "blank": 7,
+            "withPenalty": 45,
+            "withoutPenalty": 50,
+            "rank": 4
+          },
+          "overallWithPenalty": 27.71,
+          "overallRank": 7
+        },
+        {
+          "id": "28374615",
+          "name": "قامتی",
+          "math": {
+            "correct": 3,
+            "wrong": 1,
+            "blank": 12,
+            "withPenalty": 16.67,
+            "withoutPenalty": 18.75,
+            "rank": 10
+          },
+          "science": {
+            "correct": 7,
+            "wrong": 4,
+            "blank": 9,
+            "withPenalty": 28.33,
+            "withoutPenalty": 35,
+            "rank": 10
+          },
+          "overallWithPenalty": 22.5,
+          "overallRank": 9
+        },
+        {
+          "id": "29485763",
+          "name": "محمد رضایی",
+          "math": {
+            "correct": 8,
+            "wrong": 5,
+            "blank": 3,
+            "withPenalty": 39.58,
+            "withoutPenalty": 50,
+            "rank": 3
+          },
+          "science": {
+            "correct": 7,
+            "wrong": 2,
+            "blank": 11,
+            "withPenalty": 31.67,
+            "withoutPenalty": 35,
+            "rank": 7
+          },
+          "overallWithPenalty": 35.63,
+          "overallRank": 3
+        },
+        {
+          "id": "29583746",
+          "name": "نهاردانی",
+          "math": {
+            "correct": 6,
+            "wrong": 5,
+            "blank": 5,
+            "withPenalty": 27.08,
+            "withoutPenalty": 37.5,
+            "rank": 5
+          },
+          "science": {
+            "correct": 5,
+            "wrong": 9,
+            "blank": 6,
+            "withPenalty": 10,
+            "withoutPenalty": 25,
+            "rank": 17
+          },
+          "overallWithPenalty": 18.54,
+          "overallRank": 12
+        },
+        {
+          "id": "36185092",
+          "name": "ولی نژاد",
+          "math": {
+            "correct": 5,
+            "wrong": 6,
+            "blank": 5,
+            "withPenalty": 18.75,
+            "withoutPenalty": 31.25,
+            "rank": 8
+          },
+          "science": {
+            "correct": 12,
+            "wrong": 7,
+            "blank": 1,
+            "withPenalty": 48.33,
+            "withoutPenalty": 60,
+            "rank": 2
+          },
+          "overallWithPenalty": 33.54,
+          "overallRank": 4
+        },
+        {
+          "id": "38472615",
+          "name": "تقوی",
+          "math": {
+            "correct": 2,
+            "wrong": 2,
+            "blank": 12,
+            "withPenalty": 8.33,
+            "withoutPenalty": 12.5,
+            "rank": 16
+          },
+          "science": {
+            "correct": 7,
+            "wrong": 3,
+            "blank": 10,
+            "withPenalty": 30,
+            "withoutPenalty": 35,
+            "rank": 9
+          },
+          "overallWithPenalty": 19.17,
+          "overallRank": 11
+        },
+        {
+          "id": "47283915",
+          "name": "مبارکی",
+          "math": {
+            "correct": 1,
+            "wrong": 3,
+            "blank": 12,
+            "withPenalty": 0,
+            "withoutPenalty": 6.25,
+            "rank": 20
+          },
+          "science": {
+            "correct": 5,
+            "wrong": 6,
+            "blank": 9,
+            "withPenalty": 15,
+            "withoutPenalty": 25,
+            "rank": 14
+          },
+          "overallWithPenalty": 7.5,
+          "overallRank": 19
+        },
+        {
+          "id": "48291736",
+          "name": "خداوردیان",
+          "math": {
+            "correct": 2,
+            "wrong": 5,
+            "blank": 9,
+            "withPenalty": 2.08,
+            "withoutPenalty": 12.5,
+            "rank": 19
+          },
+          "science": {
+            "correct": 6,
+            "wrong": 3,
+            "blank": 11,
+            "withPenalty": 25,
+            "withoutPenalty": 30,
+            "rank": 11
+          },
+          "overallWithPenalty": 13.54,
+          "overallRank": 16
+        },
+        {
+          "id": "50293847",
+          "name": "محمد مهدی احمدی",
+          "math": {
+            "correct": 3,
+            "wrong": 2,
+            "blank": 11,
+            "withPenalty": 14.58,
+            "withoutPenalty": 18.75,
+            "rank": 11
+          },
+          "science": {
+            "correct": 4,
+            "wrong": 3,
+            "blank": 13,
+            "withPenalty": 15,
+            "withoutPenalty": 20,
+            "rank": 14
+          },
+          "overallWithPenalty": 14.79,
+          "overallRank": 15
+        },
+        {
+          "id": "51827364",
+          "name": "شریفیان",
+          "math": {
+            "correct": 8,
+            "wrong": 0,
+            "blank": 8,
+            "withPenalty": 50,
+            "withoutPenalty": 50,
+            "rank": 1
+          },
+          "science": {
+            "correct": 11,
+            "wrong": 1,
+            "blank": 8,
+            "withPenalty": 53.33,
+            "withoutPenalty": 55,
+            "rank": 1
+          },
+          "overallWithPenalty": 51.67,
+          "overallRank": 1
+        },
+        {
+          "id": "57283940",
+          "name": "احمدی",
+          "math": {
+            "correct": 1,
+            "wrong": 1,
+            "blank": 14,
+            "withPenalty": 4.17,
+            "withoutPenalty": 6.25,
+            "rank": 17
+          },
+          "science": {
+            "correct": 11,
+            "wrong": 4,
+            "blank": 5,
+            "withPenalty": 48.33,
+            "withoutPenalty": 55,
+            "rank": 2
+          },
+          "overallWithPenalty": 26.25,
+          "overallRank": 8
+        },
+        {
+          "id": "61728394",
+          "name": "موسی کاظمی",
+          "math": {
+            "correct": 4,
+            "wrong": 0,
+            "blank": 12,
+            "withPenalty": 25,
+            "withoutPenalty": 25,
+            "rank": 7
+          },
+          "science": {
+            "correct": 3,
+            "wrong": 3,
+            "blank": 14,
+            "withPenalty": 10,
+            "withoutPenalty": 15,
+            "rank": 17
+          },
+          "overallWithPenalty": 17.5,
+          "overallRank": 13
+        },
+        {
+          "id": "62938475",
+          "name": "اینانلو فر",
+          "math": {
+            "correct": 3,
+            "wrong": 3,
+            "blank": 10,
+            "withPenalty": 12.5,
+            "withoutPenalty": 18.75,
+            "rank": 13
+          },
+          "science": {
+            "correct": 2,
+            "wrong": 2,
+            "blank": 16,
+            "withPenalty": 6.67,
+            "withoutPenalty": 10,
+            "rank": 19
+          },
+          "overallWithPenalty": 9.58,
+          "overallRank": 17
+        },
+        {
+          "id": "64738291",
+          "name": "ابراهیمی",
+          "math": {
+            "correct": 3,
+            "wrong": 0,
+            "blank": 13,
+            "withPenalty": 18.75,
+            "withoutPenalty": 18.75,
+            "rank": 8
+          },
+          "science": {
+            "correct": 5,
+            "wrong": 1,
+            "blank": 14,
+            "withPenalty": 23.33,
+            "withoutPenalty": 25,
+            "rank": 12
+          },
+          "overallWithPenalty": 21.04,
+          "overallRank": 10
+        },
+        {
+          "id": "73928461",
+          "name": "سربندی",
+          "math": {
+            "correct": 5,
+            "wrong": 2,
+            "blank": 9,
+            "withPenalty": 27.08,
+            "withoutPenalty": 31.25,
+            "rank": 5
+          },
+          "science": {
+            "correct": 8,
+            "wrong": 2,
+            "blank": 10,
+            "withPenalty": 36.67,
+            "withoutPenalty": 40,
+            "rank": 5
+          },
+          "overallWithPenalty": 31.88,
+          "overallRank": 5
+        },
+        {
+          "id": "82736459",
+          "name": "بابایی",
+          "math": {
+            "correct": 3,
+            "wrong": 4,
+            "blank": 9,
+            "withPenalty": 10.42,
+            "withoutPenalty": 18.75,
+            "rank": 14
+          },
+          "science": {
+            "correct": 6,
+            "wrong": 6,
+            "blank": 8,
+            "withPenalty": 20,
+            "withoutPenalty": 30,
+            "rank": 13
+          },
+          "overallWithPenalty": 15.21,
+          "overallRank": 14
+        },
+        {
+          "id": "84729153",
+          "name": "گندم کار",
+          "math": {
+            "correct": 6,
+            "wrong": 3,
+            "blank": 7,
+            "withPenalty": 31.25,
+            "withoutPenalty": 37.5,
+            "rank": 4
+          },
+          "science": {
+            "correct": 8,
+            "wrong": 5,
+            "blank": 7,
+            "withPenalty": 31.67,
+            "withoutPenalty": 40,
+            "rank": 7
+          },
+          "overallWithPenalty": 31.46,
+          "overallRank": 6
+        },
+        {
+          "id": "93847562",
+          "name": "کیان محمودی",
+          "math": {
+            "correct": 2,
+            "wrong": 4,
+            "blank": 10,
+            "withPenalty": 4.17,
+            "withoutPenalty": 12.5,
+            "rank": 17
+          },
+          "science": {
+            "correct": 5,
+            "wrong": 6,
+            "blank": 9,
+            "withPenalty": 15,
+            "withoutPenalty": 25,
+            "rank": 14
+          },
+          "overallWithPenalty": 9.58,
+          "overallRank": 17
+        },
+        {
+          "id": "94028371",
+          "name": "سالم",
+          "math": {
+            "correct": 8,
+            "wrong": 4,
+            "blank": 4,
+            "withPenalty": 41.67,
+            "withoutPenalty": 50,
+            "rank": 2
+          },
+          "science": {
+            "correct": 8,
+            "wrong": 4,
+            "blank": 8,
+            "withPenalty": 33.33,
+            "withoutPenalty": 40,
+            "rank": 6
+          },
+          "overallWithPenalty": 37.5,
+          "overallRank": 2
+        }
+      ]
+    }
+  ]
+}
